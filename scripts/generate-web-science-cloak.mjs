@@ -46,13 +46,23 @@ function filterNew(articles, seen) {
 
 // ─── Source Fetchers ──────────────────────────────────────────────────────
 
+async function navigate(page, source, url, timeout = 60000) {
+  console.log(`  Navigating to ${url}`);
+  try {
+    const response = await page.goto(url, { waitUntil: 'domcontentloaded', timeout });
+    console.log(`  Navigation completed${response ? ` (HTTP ${response.status()})` : ''}; page=${page.url()}`);
+    return true;
+  } catch (error) {
+    let currentUrl = '(unavailable)';
+    try { currentUrl = page.url(); } catch {}
+    console.error(`  Navigation timed out/failed for ${source}: ${error.message}; current page=${currentUrl}. Skipping extraction for this URL.`);
+    return false;
+  }
+}
+
 async function fetchPhysOrg(page) {
   console.log('Fetching Phys.org...');
-  try {
-    await page.goto('https://phys.org/physics-news/', { waitUntil: 'domcontentloaded', timeout: 60000 });
-  } catch (e) {
-    console.log('Navigation warning:', e.message);
-  }
+  if (!await navigate(page, 'Phys.org', 'https://phys.org/physics-news/')) return [];
   await page.waitForTimeout(5000);
   
   const articles = await page.evaluate(() => {
@@ -92,11 +102,7 @@ async function fetchPhysOrg(page) {
 
 async function fetchScienceDaily(page) {
   console.log('Fetching ScienceDaily...');
-  try {
-    await page.goto('https://www.sciencedaily.com/news/matter_energy/physics/', { waitUntil: 'domcontentloaded', timeout: 60000 });
-  } catch (e) {
-    console.log('Navigation warning:', e.message);
-  }
+  if (!await navigate(page, 'ScienceDaily', 'https://www.sciencedaily.com/news/matter_energy/physics/')) return [];
   await page.waitForTimeout(5000);
   
   const articles = await page.evaluate(() => {
@@ -118,7 +124,7 @@ async function fetchScienceDaily(page) {
     const article = articles[i];
     try {
       console.log(`  Fetching summary ${i+1}/${Math.min(articles.length, 4)}: ${article.title.substring(0, 40)}...`);
-      await page.goto(article.url, { waitUntil: 'domcontentloaded', timeout: 30000 });
+      if (!await navigate(page, `ScienceDaily article ${article.url}`, article.url, 30000)) continue;
       await page.waitForTimeout(2000);
       const summary = await page.evaluate(() => {
         const selectors = ['.lead', '#story_text p:first-of-type', '.story-text p:first-of-type', 'article p:first-of-type', '.summary', 'meta[name="description"]'];
@@ -145,11 +151,7 @@ async function fetchScienceDaily(page) {
 
 async function fetchNatureNews(page) {
   console.log('Fetching Nature News...');
-  try {
-    await page.goto('https://www.nature.com/nature/articles?type=news', { waitUntil: 'domcontentloaded', timeout: 60000 });
-  } catch (e) {
-    console.log('Navigation warning:', e.message);
-  }
+  if (!await navigate(page, 'Nature News', 'https://www.nature.com/nature/articles?type=news')) return [];
   await page.waitForTimeout(5000);
   
   const articles = await page.evaluate(() => {
@@ -177,11 +179,7 @@ async function fetchNatureNews(page) {
 
 async function fetchPhysicsWorld(page) {
   console.log('Fetching Physics World...');
-  try {
-    await page.goto('https://physicsworld.com/news/', { waitUntil: 'domcontentloaded', timeout: 60000 });
-  } catch (e) {
-    console.log('Navigation warning:', e.message);
-  }
+  if (!await navigate(page, 'Physics World', 'https://physicsworld.com/news/')) return [];
   await page.waitForTimeout(5000);
   
   const articles = await page.evaluate(() => {
@@ -209,11 +207,7 @@ async function fetchPhysicsWorld(page) {
 
 async function fetchQuanta(page) {
   console.log('Fetching Quanta Magazine...');
-  try {
-    await page.goto('https://www.quantamagazine.org/tag/physics/', { waitUntil: 'domcontentloaded', timeout: 60000 });
-  } catch (e) {
-    console.log('Navigation warning:', e.message);
-  }
+  if (!await navigate(page, 'Quanta Magazine', 'https://www.quantamagazine.org/tag/physics/')) return [];
   await page.waitForTimeout(5000);
   
   const articles = await page.evaluate(() => {
@@ -241,11 +235,7 @@ async function fetchQuanta(page) {
 
 async function fetchArXivRecent(page) {
   console.log('Fetching arXiv recent...');
-  try {
-    await page.goto('https://arxiv.org/list/physics/recent', { waitUntil: 'domcontentloaded', timeout: 60000 });
-  } catch (e) {
-    console.log('Navigation warning:', e.message);
-  }
+  if (!await navigate(page, 'arXiv', 'https://arxiv.org/list/physics/recent')) return [];
   await page.waitForTimeout(5000);
   
   const articles = await page.evaluate(() => {
