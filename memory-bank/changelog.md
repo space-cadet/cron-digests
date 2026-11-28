@@ -1,5 +1,14 @@
 # Changelog
 
+## [2026-11-28]
+
+### Changed
+- `scripts/generate-web-science-cloak.mjs` now logs navigation outcomes and returns no results on page-navigation failure; per-article ScienceDaily failures are skipped rather than extracting stale page content.
+
+### Generated
+- Added the 2026-11-28 arXiv digest (11 papers) and Moltbook research digest (12 validated items); added the 2026-11-27 Web Science fallback digest (8 items).
+- Moltbook run `e6425ec` and remote viewer-index rebuild `4179b23` were preserved in merge commit `4a4a349` and pushed to `origin/main`; primary-site deployment/live verification remains unverified.
+
 ## [2026-08-26]
 
 ### Added

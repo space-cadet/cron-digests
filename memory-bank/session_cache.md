@@ -1,19 +1,33 @@
 # Session Cache
 
-*Last Updated: 2026-08-26 10:46 IST*
+*Last Updated: 2026-11-28 20:14 IST*
 
-**Started**: 2026-08-26 04:35 UTC / 10:05 IST
-**Focus Task**: T22/T24 — Moltbook repair and primary deployment
-**Session File**: `sessions/2026-08-26-morning.md`
-**Status**: ✅ Completed
+**Current Session**: 2026-11-28 20:14 IST — digest reconciliation, Memory Bank follow-up, and push.
+**Focus Tasks**: T8/T22/T24 operational follow-up; completed task statuses unchanged.
+**Session File**: `sessions/2026-11-28-evening.md`
+**Status**: Memory Bank updates and merged push recorded; primary-site deployment/live verification remains open.
+
+**Previous Session Started**: 2026-08-26 04:35 UTC / 10:05 IST
+**Previous Focus Task**: T22/T24 — Moltbook repair and primary deployment
+**Previous Session File**: `sessions/2026-08-26-morning.md`
+**Previous Status**: ✅ Completed
 
 ## Overview
 
 - Active: 0 | Paused: 0 | Completed: 6 (T18, T20, T21, T22, T23, T24)
-- Last Session: 2026-08-26 morning (T22/T24)
-- Current Period: morning
+- Last Session: 2026-11-28 evening (daily digest run review)
+- Previous detailed project session: 2026-08-26 morning (T22/T24)
+- Current Period: evening
 
-## Completed This Session
+## Current Session Work — 2026-11-27–28
+
+- Web Science 2026-11-27: 8-item partial fallback after CloakBrowser exited 137; deployment and push were reported successful.
+- arXiv 2026-11-28: 11 items; digest was announced, and commit `ce40275` is in shared local/remote history.
+- Moltbook 2026-11-28: 12 validated items; `e6425ec` and `4179b23` were merged as `4a4a349` and pushed to `origin/main`.
+- Rebuilt JSON/SQLite index and checked crawler syntax. Primary-site deployment/live verification remains unverified.
+- Next: verify the digest on the primary site before reporting it live.
+
+## Previous Session Summary — 2026-08-26
 
 ### T22/T24: Moltbook repair and deployment automation ✅
 **Completed:** 2026-08-26 10:01 IST
@@ -24,7 +38,7 @@
 - `quantumofgravity.com` is primary; all three feed jobs run `scripts/deploy-live.sh`.
 - Viewer cache handling and source filters were fixed and live-verified.
 
-## Completed Today
+## Earlier Completed Work — 2026-07-25
 
 ### T23: Backfill Missing Digests ✅
 **Completed:** 2026-07-25 18:07 UTC
@@ -58,7 +72,7 @@ User reported cron digest jobs "not running". Investigation revealed:
 7. **Committed and pushed** all changes to GitHub
 8. **Updated memory bank:** activeContext.md, progress.md, tasks.md, T23 task file
 
-## Files Created/Modified
+## T23 Files Created/Modified — 2026-07-25
 
 - `scripts/backfill-arxiv.py` (new)
 - `arxiv/2026-05-16.md`, `2026-05-23.md`, `2026-06-02.md`, `2026-07-04.md`, `2026-07-16.md`
@@ -71,17 +85,17 @@ User reported cron digest jobs "not running". Investigation revealed:
 
 ## Next Session
 
-- Monitor the next scheduled Moltbook research and deployment runs.
-- Consider protected CI credentials for the self-hosted deployment path.
+- Reconcile local `main` and `origin/main`, preserving both viewer-index changes.
+- Verify deployment of the 2026-11-28 Moltbook digest after reconciliation.
+- Continue monitoring scheduled feed/deployment jobs; consider protected CI credentials.
 
 ## Session History (Last 5)
 
-1. `sessions/2026-07-25-evening.md` — T23: Backfill missing digests
-2. `sessions/2026-07-07-afternoon.md` — T20/T21: Server migration + Modular redesign
-3. `sessions/2026-06-23-morning.md` — T18: Verification pipeline
-4. `sessions/2026-06-19-early.md` — T16/T17: Bug fixes and K2.7 subagent
-5. `sessions/2026-06-16-morning.md` — T15: arXiv HTML fix
-6. `sessions/2026-08-26-morning.md` — T22/T24: Moltbook repair, deployment automation, and viewer fixes
+1. `sessions/2026-11-28-evening.md` — Daily digest run status and branch reconciliation
+2. `sessions/2026-08-26-morning.md` — T22/T24: Moltbook repair, deployment automation, and viewer fixes
+3. `sessions/2026-07-25-evening.md` — T23: Backfill missing digests
+4. `sessions/2026-07-07-afternoon.md` — T20/T21: Server migration + modular redesign
+5. `sessions/2026-06-23-morning.md` — T18: Verification pipeline
 
 ---
-*Updated: 2026-08-26 10:46 IST*
+*Updated: 2026-11-28 20:14 IST*
