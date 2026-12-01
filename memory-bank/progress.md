@@ -1,6 +1,14 @@
 # Project Progress
 
-*Last Updated: 2026-08-26 10:46 IST*
+*Last Updated: 2026-11-28 20:14 IST*
+
+## 2026-11-27–28 Operational Runs
+
+- Web Science 2026-11-27: 8-item partial fallback after CloakBrowser exit 137; deployment and push were reported successful.
+- arXiv 2026-11-28: 11-item digest exists and was announced; source commit `ce40275` is in shared history.
+- Moltbook 2026-11-28: 12 validated items; `e6425ec` and remote index rebuild `4179b23` were preserved in merge commit `4a4a349`, pushed to `origin/main`.
+- JSON/SQLite index rebuild and crawler syntax check passed. Primary-site deployment/live verification was not performed.
+- Next: verify the new Moltbook digest on the primary site before reporting it live.
 
 ## What Works
 
@@ -99,9 +107,9 @@ None. T22, T24, and the source-filter repair are complete.
 
 ## Next Priorities
 
-1. **T22: Fix Moltbook API** — investigate 401, restore content
-2. Consider CI auto-deploy to server (rsync step)
-3. Monitor user feedback on calendar UI
+1. Verify whether the 2026-11-28 Moltbook digest reached the primary site; deployment was not performed in this session.
+2. Continue monitoring scheduled source jobs and live-site verification.
+3. Keep protected CI deployment credentials on the roadmap.
 
 ## Architecture Decision
 
@@ -110,4 +118,4 @@ None. T22, T24, and the source-filter repair are complete.
 - **Deployment:** Cron-driven `scripts/deploy-live.sh` to the self-hosted primary; GitHub Actions Pages deployment is the backup.
 
 ---
-*Updated: 2026-08-26 10:46 IST*
+*Updated: 2026-11-28 20:14 IST*

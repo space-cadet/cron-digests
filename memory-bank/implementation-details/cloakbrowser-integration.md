@@ -1,7 +1,7 @@
 # CloakBrowser Integration for Web-Science Digest
 
 *Created: 2026-05-18 11:25:00 IST*
-*Last Updated: 2026-05-18 11:25:00 IST*
+*Last Updated: 2026-11-28 20:14 IST*
 *Related Task: [T8](../tasks/T8.md)*
 
 ## Overview
@@ -204,3 +204,7 @@ function scoreArticle(title, summary) {
 - [ ] Add retry logic with exponential backoff for transient failures
 - [ ] Cache article metadata to reduce redundant fetches
 - [ ] Consider Playwright stealth plugins as lighter alternative to full CloakBrowser
+
+## Navigation Failure Handling (2026-11-28)
+
+The generator's shared `navigate(page, source, url, timeout)` helper logs the destination and, after a successful navigation, the HTTP status and current page URL. On navigation failure it logs the source, error, and current URL, returns `false`, and callers return an empty article list instead of extracting from whatever page remained loaded. ScienceDaily per-article navigation failures use `continue` so one unavailable article does not abort the remaining summaries. This behavior was added in commit `e6425ec`, now included in pushed merge commit `4a4a349`. `node --check` passed during reconciliation; no live browser run or primary-site deployment was performed.
