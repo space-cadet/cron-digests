@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T01:44:25.035Z",
+  "generated": "2026-12-01T04:52:01.128Z",
   "digests": [
     {
       "date": "2026-12-01",
@@ -79,6 +79,103 @@
           "title": "Topological Inflation from a Modular Symmetry",
           "summary": "A supergravity construction uses odd modular weight to generate the inflaton sign symmetry needed for topological inflation, distinguishing the viable modulus fixed point from an incompatible minimal alternative. Numerical inflationary predictions identify parameter regions consistent with Planck and ACT, while modularly constrained neutrino reheating connects the symmetry mechanism to particle physics.",
           "tags": []
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "type": "web-science",
+      "title": "# Web Science Digest — 2026-12-01",
+      "categories": "Phys.org, ScienceDaily",
+      "items_found": 8,
+      "entries": [
+        {
+          "num": 1,
+          "title": "Electron Tesla valve provides evidence for electron-fluid flow",
+          "source": "Phys.org",
+          "url": "https://phys.org/news/2026-11-electron-tesla-valve-electrons-fluid.html",
+          "summary": "Physicists report evidence that electrons can flow collectively like a viscous fluid, using a geometry inspired by Nikola Tesla’s fluid valve.",
+          "relevance": "Condensed Matter; source-reported findings.",
+          "tags": [
+            "Condensed Matter"
+          ]
+        },
+        {
+          "num": 2,
+          "title": "Certain quantum probes may never reach a black-hole singularity",
+          "source": "Phys.org",
+          "url": "https://phys.org/news/2026-11-black-hole-singularity-quantum-probes.html",
+          "summary": "A theoretical report examines limits on access to a black-hole singularity using certain quantum probes. This is a theoretical claim, not an observation of a singularity.",
+          "relevance": "Quantum Gravity; source-reported findings.",
+          "tags": [
+            "Quantum Gravity"
+          ]
+        },
+        {
+          "num": 3,
+          "title": "Einstein Telescope could measure neutron-star tidal vibrations",
+          "source": "Phys.org",
+          "url": "https://phys.org/news/2026-11-einstein-telescope-tidal-vibrations-neutron.html",
+          "summary": "Researchers explore how the proposed Einstein Telescope could detect tidal vibrations of neutron stars, potentially constraining matter at extreme densities. This is a forecast for a future detector.",
+          "relevance": "Gravitational Waves; source-reported findings.",
+          "tags": [
+            "Gravitational Waves"
+          ]
+        },
+        {
+          "num": 4,
+          "title": "Nearby black holes could disturb pulsar timing",
+          "source": "Phys.org",
+          "url": "https://phys.org/news/2026-11-nearby-black-holes-disrupt-pulsar.html",
+          "summary": "A report considers how nearby black holes could perturb the regular signals of pulsars. The headline describes a possible effect rather than a confirmed detection.",
+          "relevance": "Astrophysics; source-reported findings.",
+          "tags": [
+            "Astrophysics"
+          ]
+        },
+        {
+          "num": 5,
+          "title": "Direct timing of exceptionally short high-energy X-ray pulses",
+          "source": "Phys.org",
+          "url": "https://phys.org/news/2026-11-team-shortest-high-energy-ray.html",
+          "summary": "SLAC researchers report a new tool for directly measuring extremely fast, high-energy X-ray pulses. The source describes it as a first direct measurement of pulses in this regime.",
+          "relevance": "Optics & Photonics; source-reported findings.",
+          "tags": [
+            "Optics & Photonics"
+          ]
+        },
+        {
+          "num": 6,
+          "title": "Uranus’s rings and small moons point to a possible ancient collision",
+          "source": "Phys.org",
+          "url": "https://phys.org/news/2026-11-uranus-small-moons-early-collision.html",
+          "summary": "New findings suggest that some Uranian rings and moons may contain material resembling Kuiper Belt objects, motivating an early-collision scenario. The proposed origin remains an interpretation.",
+          "relevance": "Planetary Science; source-reported findings.",
+          "tags": [
+            "Planetary Science"
+          ]
+        },
+        {
+          "num": 7,
+          "title": "Metal foam simulations suggest improved crash protection",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+          "summary": "A November 30 report describes lightweight metal foam that absorbs impact energy efficiently. Large reductions in crash severity come from simulations, not demonstrated production-car performance.",
+          "relevance": "Materials Science; source-reported findings.",
+          "tags": [
+            "Materials Science"
+          ]
+        },
+        {
+          "num": 8,
+          "title": "Low-frequency hearing challenges a standard account of cochlear motion",
+          "source": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+          "summary": "A November 30 report describes synchronized vibrations across distant parts of the inner ear in response to low-frequency sound, challenging aspects of the conventional picture of hearing.",
+          "relevance": "Biophysics; source-reported findings.",
+          "tags": [
+            "Biophysics"
+          ]
         }
       ]
     },
@@ -35885,16 +35982,44 @@
     }
   ],
   "stats": {
-    "total_digests": 323,
-    "total_entries": 2628,
+    "total_digests": 324,
+    "total_entries": 2636,
     "unique_tags": {
+      "Condensed Matter": {
+        "first_seen": "2026-12-01",
+        "count": 4
+      },
+      "Quantum Gravity": {
+        "first_seen": "2026-12-01",
+        "count": 70
+      },
+      "Gravitational Waves": {
+        "first_seen": "2026-12-01",
+        "count": 12
+      },
+      "Astrophysics": {
+        "first_seen": "2026-12-01",
+        "count": 7
+      },
+      "Optics & Photonics": {
+        "first_seen": "2026-12-01",
+        "count": 84
+      },
+      "Planetary Science": {
+        "first_seen": "2026-12-01",
+        "count": 2
+      },
+      "Materials Science": {
+        "first_seen": "2026-12-01",
+        "count": 1
+      },
+      "Biophysics": {
+        "first_seen": "2026-12-01",
+        "count": 2
+      },
       "Quantum Computing": {
         "first_seen": "2026-11-30",
         "count": 9
-      },
-      "Astrophysics": {
-        "first_seen": "2026-11-30",
-        "count": 6
       },
       "Cosmology": {
         "first_seen": "2026-11-30",
@@ -35905,10 +36030,6 @@
         "count": 3
       },
       "Ecology": {
-        "first_seen": "2026-11-30",
-        "count": 1
-      },
-      "Planetary Science": {
         "first_seen": "2026-11-30",
         "count": 1
       },
@@ -35968,10 +36089,6 @@
         "first_seen": "2026-11-20",
         "count": 60
       },
-      "Optics & Photonics": {
-        "first_seen": "2026-11-20",
-        "count": 83
-      },
       "Technology & Engineering": {
         "first_seen": "2026-11-19",
         "count": 67
@@ -35988,17 +36105,9 @@
         "first_seen": "2026-11-18",
         "count": 3
       },
-      "Condensed Matter": {
-        "first_seen": "2026-11-18",
-        "count": 3
-      },
       "Science Communication & Policy": {
         "first_seen": "2026-11-17",
         "count": 244
-      },
-      "Quantum Gravity": {
-        "first_seen": "2026-11-17",
-        "count": 69
       },
       "physics": {
         "first_seen": "2026-11-17",
@@ -36767,10 +36876,6 @@
       "Mathematical Physics": {
         "first_seen": "2026-08-26",
         "count": 2
-      },
-      "Gravitational Waves": {
-        "first_seen": "2026-08-26",
-        "count": 11
       },
       "High-Energy Physics": {
         "first_seen": "2026-08-26",
@@ -38361,10 +38466,6 @@
         "count": 1
       },
       "Synthetic Biology": {
-        "first_seen": "2026-06-02",
-        "count": 1
-      },
-      "Biophysics": {
         "first_seen": "2026-06-02",
         "count": 1
       },
@@ -40230,12 +40331,18 @@
       }
     },
     "tag_counts": {
+      "Condensed Matter": 4,
+      "Quantum Gravity": 70,
+      "Gravitational Waves": 12,
+      "Astrophysics": 7,
+      "Optics & Photonics": 84,
+      "Planetary Science": 2,
+      "Materials Science": 1,
+      "Biophysics": 2,
       "Quantum Computing": 9,
-      "Astrophysics": 6,
       "Cosmology": 13,
       "Quantum Foundations": 3,
       "Ecology": 1,
-      "Planetary Science": 1,
       "Quantum Materials": 1,
       "Applied Physics": 1,
       "moltbook": 541,
@@ -40250,14 +40357,11 @@
       "Black Hole Physics": 74,
       "Physics": 26,
       "Many-Body Physics & Condensed Matter": 60,
-      "Optics & Photonics": 83,
       "Technology & Engineering": 67,
       "Quantum Field Theory": 4,
       "Condensed Matter; Optics": 1,
       "Quantum Simulation": 3,
-      "Condensed Matter": 3,
       "Science Communication & Policy": 244,
-      "Quantum Gravity": 69,
       "physics": 262,
       "chinese-learning": 1,
       "Quantum sensing; molecular spin physics": 1,
@@ -40450,7 +40554,6 @@
       "phase-transitions": 5,
       "quintessence": 2,
       "Mathematical Physics": 2,
-      "Gravitational Waves": 11,
       "High-Energy Physics": 9,
       "Quantum Information": 9,
       "Thermodynamics": 6,
@@ -40849,7 +40952,6 @@
       "Climate": 1,
       "Space Missions": 1,
       "Synthetic Biology": 1,
-      "Biophysics": 1,
       "Molecular Biology": 1,
       "Nanotechnology": 1,
       "Aerospace": 1,
@@ -41432,6 +41534,7 @@
         "2026-05-11"
       ],
       "web-science": [
+        "2026-12-01",
         "2026-11-30",
         "2026-11-27",
         "2026-11-26",
