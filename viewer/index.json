@@ -1,6 +1,87 @@
 {
-  "generated": "2026-12-03T04:53:34.582Z",
+  "generated": "2026-12-04T01:43:36.013Z",
   "digests": [
+    {
+      "date": "2026-12-04",
+      "type": "arxiv",
+      "title": "# arXiv Digest — 2026-12-04",
+      "categories": "hep-th",
+      "items_found": 12,
+      "entries": [
+        {
+          "num": 1,
+          "title": "Quantum spacetime signatures in neutrino oscillation phases",
+          "summary": "A deformation of translation symmetry produces neutrino phase shifts without introducing nonunitary decoherence: the calculation applies κ-Poincaré transformations directly to the density matrix. The resulting departures from L/E scaling and displaced oscillation nodes connect a quantum-spacetime model to KamLAND sensitivity estimates and prospective solar-neutrino tests, rather than claiming an observed signal.",
+          "tags": []
+        },
+        {
+          "num": 2,
+          "title": "Flavor-incoherent Luttinger liquids from emergent paraparticles",
+          "summary": "Generalized bosonization and an exact Toeplitz-determinant correlator identify a low-energy phase of spin-S Maassarani-Mathieu chains in which conventional charge transport coexists with exponentially decaying single-particle coherence. Ballistic generalized hydrodynamics survives the extensive flavor degeneracy, giving a concrete way to distinguish emergent paraparticles through correlations rather than through charge motion alone.",
+          "tags": []
+        },
+        {
+          "num": 3,
+          "title": "Exact POVM Steering Bound for High-Dimensional Werner States",
+          "summary": "A complex-Gaussian construction supplies a single hidden-state ensemble reproducing arbitrary POVMs on Werner states, establishing the exact critical visibility 1−1/d in every local dimension. Equality analysis also shows that two copies of the threshold state become steerable with projective measurements, separating single-copy measurement power from multicopy activation.",
+          "tags": []
+        },
+        {
+          "num": 4,
+          "title": "Classical reproduction of quantum advantage experiments on thermalizing many-body dynamics",
+          "summary": "Replacing full dynamical simulation with small-patch Gibbs calculations of an effective prethermal Hamiltonian reproduces selected observables from large quantum-simulation experiments on a single GPU. Reported IBM discrepancies are 0.016 in magnetization and 0.008 in two correlators, with further trapped-ion and analogue-simulator comparisons; the challenge to quantum advantage concerns these measured observables and the prethermal window, not arbitrary quantum dynamics.",
+          "tags": []
+        },
+        {
+          "num": 5,
+          "title": "Positive energy theorem with weakened energy conditions and applications in semiclassical gravity",
+          "summary": "An adapted Witten-spinor proof replaces the pointwise dominant energy condition with a quantum-energy-inequality-inspired averaged bound while retaining positivity of ADM energy-momentum on asymptotically flat spin initial data. Establishing the Dirac-Witten operator's isomorphism makes the theorem applicable to specified nonminimally coupled classical scalars and quantum scalar fields, extending gravitational stability arguments into settings with local negative energy.",
+          "tags": []
+        },
+        {
+          "num": 6,
+          "title": "The Exact M5-brane Superconformal Index",
+          "summary": "A proposed nested-Young-diagram formula removes the remaining integral from the generic-fugacity M5-brane index, motivated by a Nahm pole in the five-dimensional reduction. Proofs at N=1 and in several limits support the construction, while its giant-graviton interpretation and truncation of the black-hole-regime 1/N expansion remain conjectural; the payoff is a much more explicit route to protected six-dimensional and holographic counting.",
+          "tags": []
+        },
+        {
+          "num": 7,
+          "title": "Error Detection versus Zero-Noise Extrapolation for Logical CCZ Magic in the [[8,3,2]] Code on Heavy-Hex and Trapped-Ion Processors",
+          "summary": "Syndrome-resolved stabilizer bounds certify encoded CCZ magic on two IBM Heron processors without discarding shots, with observed win rates around 87.7–87.9% above the 83.33% ceiling. Hardware comparisons examine error detection and noise extrapolation, while an exact correlated-stabilizer counterexample shows why the reported two-copy Bell statistics alone cannot establish magic without additional assumptions.",
+          "tags": []
+        },
+        {
+          "num": 8,
+          "title": "Exposing Open-Boundary Spectra and Complex Momenta from Bulk Measurements",
+          "summary": "A weak static scatterer in a periodic non-Hermitian bulk makes retarded-Green-function variations reveal complex momenta and open-boundary spectral information. The derived outgoing-returning selection rule matches boundary pairing on the spectral upper envelope rather than generically, and higher-order scattering extends the mechanism to higher dimensions and finite-lifetime interacting quasiparticles.",
+          "tags": []
+        },
+        {
+          "num": 9,
+          "title": "Relativistic Tensor Virial Theorem in FLRW Spacetimes",
+          "summary": "A relativistic tensor virial identity shows that bounded, spatially confined systems with negligible self-gravity have vanishing long-time averaged integrated stresses in flat FLRW spacetime under the stated energy assumptions. The proof does not require periodic or stationary motion, and Nambu-Goto branes distinguish truly confined systems from expanding configurations, ruling out sustained dark-energy pressure from the former's internal dynamics.",
+          "tags": []
+        },
+        {
+          "num": 10,
+          "title": "Smooth the Edges: Spectral features and non-Gaussianity in a rounded Starobinsky potential",
+          "summary": "Calculating the power spectrum and bispectrum across a quadratic rounding of a broken-linear inflationary potential separates k³ amplification from massive modes and k⁴ growth from superhorizon gradients. Junction interactions yield an equilateral-like bispectrum near the first peak for a long quadratic stage, with benchmark amplitude about 0.3, whereas the sharp Starobinsky limit becomes local-like; smoothing therefore changes more than just spectral oscillations.",
+          "tags": []
+        },
+        {
+          "num": 11,
+          "title": "Monodromy defects, anomalies, and spontaneous symmetry breaking",
+          "summary": "Global anomalies are used to determine when symmetries must break on monodromy defects, with free-fermion and large-N Gross-Neveu models providing controlled tests in three dimensions. For eight Majorana fermions, the resulting defect scattering emits twisted-sector excitations and reduces to a Maldacena-Ludwig boundary condition, tying anomaly matching to unusual observable defect dynamics and applications in gauge theories.",
+          "tags": []
+        },
+        {
+          "num": 12,
+          "title": "A Single-Term Recursion for MHV Gravity Amplitudes",
+          "summary": "A coordinated BCFW-like spinor deformation turns the recursion for tree-level MHV gravity into one Gaussian-elimination step on Hodges' matrix. Comparing its soft-shift operator with an earlier recursion generates infinitely many differential operators annihilating the amplitudes, and extension to single-trace Einstein-Yang-Mills exposes additional structure behind efficient gravitational scattering calculations.",
+          "tags": []
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "type": "arxiv",
@@ -36869,8 +36950,8 @@
     }
   ],
   "stats": {
-    "total_digests": 331,
-    "total_entries": 2707,
+    "total_digests": 332,
+    "total_entries": 2719,
     "unique_tags": {
       "Quantum Information & Computing": {
         "first_seen": "2026-12-03",
@@ -42312,6 +42393,7 @@
     },
     "dates_by_type": {
       "arxiv": [
+        "2026-12-04",
         "2026-12-03",
         "2026-12-01",
         "2026-11-28",
